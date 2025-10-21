@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "NumberPrinter": {
+      "commandName": "Project",
+      "commandLineArgs": "7 120 Michael"
+    }
+  }
+}

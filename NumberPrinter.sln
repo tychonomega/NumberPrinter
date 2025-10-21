@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NumberPrinter", "NumberPrinter\NumberPrinter.csproj", "{BE6057B4-FD6C-4497-BA36-32F0BC1DA69D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tests", "Tests\Tests.csproj", "{768886BB-A3B2-4BFE-B0B0-EDB6E4005414}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BE6057B4-FD6C-4497-BA36-32F0BC1DA69D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE6057B4-FD6C-4497-BA36-32F0BC1DA69D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE6057B4-FD6C-4497-BA36-32F0BC1DA69D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE6057B4-FD6C-4497-BA36-32F0BC1DA69D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{768886BB-A3B2-4BFE-B0B0-EDB6E4005414}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{768886BB-A3B2-4BFE-B0B0-EDB6E4005414}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{768886BB-A3B2-4BFE-B0B0-EDB6E4005414}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{768886BB-A3B2-4BFE-B0B0-EDB6E4005414}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CA2AFC1F-6EBE-4FBB-BE62-13AAF2F061F6}
+	EndGlobalSection
+EndGlobal
